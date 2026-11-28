@@ -167,13 +167,9 @@ Before assembling the project, make sure you have:
 - Jumper wires and breadboards.
   
 
-### 1. Open the Arduino Source Files
+1. Open the Arduino IDE and load each .ino file from its corresponding directory under src/.
 
-Open the Arduino IDE and load each .ino file from its corresponding directory under src/.
-
-### 2. Configure the Arduino Boards
-
-Connect each Arduino individually to your computer and upload its corresponding program.
+2. Connect each Arduino individually to your computer and upload its corresponding program.
 
 | Arduino | Source Directory | Responsibility |
 |---|---|---|
@@ -184,9 +180,7 @@ Connect each Arduino individually to your computer and upload its corresponding 
 
 Make sure the correct board and serial port are selected in the Arduino IDE.
 
-### 3. Connect the I2C Communication Bus
-
-Connect the boards using the shared I2C lines:
+3. Connect the boards using the shared I2C lines:
 
 ```text
 Arduino 1       Arduino 2       Arduino 3       Arduino 4
@@ -200,9 +194,7 @@ Connect the appropriate power lines and ensure all boards share a common ground.
 
 Refer to the wiring diagrams in the docs/ directory for the complete hardware configuration.
 
-### 4. Power On the System
-
-Power the peripheral Arduino boards first, followed by the central controller. Verify that the LCD displays the incoming sensor readings.
+### 4. Power the peripheral Arduino boards first, followed by the central controller. Verify that the LCD displays the incoming sensor readings.
 
 The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
 
