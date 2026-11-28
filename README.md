@@ -37,10 +37,10 @@ This project was developed collaboratively by four UIC Computer Science students
 
 | Team Member | Contribution |
 |---|---|
-| Turbayar Zorig | Arduino 4 |
+| Turbayar Zorig | Air Quality Aruino |
 | Justin Agushi | Controller Arduino |
-| Troy Moltumyr | Arduino 3 |
-| Andrew Russ | Arduino 2 |
+| Troy Moltumyr | Temperature Arduino |
+| Andrew Russ | Ultrasonic Arduino |
 
 ## Project Overview
 
