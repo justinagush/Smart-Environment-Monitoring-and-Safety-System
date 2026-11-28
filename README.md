@@ -25,11 +25,7 @@ This project was developed collaboratively by four UIC Computer Science students
 
 ## Project Overview
 
-The Smart Environment Monitoring and Safety System is an embedded systems project designed to monitor environmental conditions and provide immediate feedback when potentially unsafe situations are detected.
-
-The system uses four Arduino Uno boards connected through I2C communication. Each board is responsible for a different part of the monitoring process, allowing multiple sensors to operate simultaneously without relying on a single microcontroller to handle every task.
-
-A central Arduino collects information from the other three boards and presents the readings on an LCD screen. Depending on the detected conditions, the system can also activate LEDs or an audible buzzer to notify users of potential hazards.
+The Smart Environment Monitoring and Safety System is a project designed to monitor environmental conditions and provide immediate feedback when potentially unsafe situations are detected. The system uses four Arduino Uno boards connected through I2C communication. Each board is responsible for a different part of the monitoring process, allowing multiple sensors to operate at the same time without relying on a single microcontroller to handle every task. A central Arduino collects information from the other three boards and presents the readings on an LCD screen. Depending on the detected conditions, the system can also activate LEDs or a buzzer to notify users of potential hazards.
 
 ### How It Works
 
@@ -37,34 +33,32 @@ The individual Arduino boards gather information from their connected environmen
 
 ## System Architecture
 
-The project uses a master-and-slave architecture, with Arduino 1 serving as the central controller and Arduinos 2, 3, and 4 acting as peripheral devices.
+The project uses a master slave architecture, with Arduino 1 serving as the central controller and Arduinos 2, 3, and 4 acting as peripheral devices.
 
 ### Arduino 1: Central Controller
 
 - Receives sensor information from the other Arduino boards.
-- Manages communication through the I2C bus.
-- Displays environmental readings on a 16x2 LCD.
-- Uses pushbuttons to cycle between different information displays.
+- Manages communication through I2C.
+- Displays environmental data on a 16x2 LCD.
+- Uses pushbuttons to cycle between different information on the LCD.
 
 ### Arduino 2: Ultrasonic Proximity Detection
 
 - Uses an ultrasonic sensor to measure the distance of nearby objects.
-- Sends distance readings to the central controller.
+- Sends distance data to the central controller.
 - Activates a buzzer when an object is detected within 5 cm.
-- Provides an additional proximity warning system.
 
 ### Arduino 3: Temp and Humidity Monitoring
 
 - Collects temperature and humidity readings.
 - Uses photoresistors to monitor light intensity.
-- Sends collected sensor information to the central controller.
-- Uses LEDs to indicate environmental conditions.
+- Sends collected sensor data to the central controller.
+- Uses LEDs to indicate safe to hazardous conditions.
 
 ### Arduino 4: Air Quality Monitoring
 
 - Uses a carbon monoxide sensor to monitor air quality.
-- Sends carbon monoxide readings to the central controller.
-- Activates visual warning indicators when configured safety thresholds are exceeded.
+- Sends carbon monoxide data to the central controller.
 
 ### Communication Between Boards
 
@@ -139,28 +133,19 @@ Arduino 1 acts as the master controller, while the remaining boards act as I2C p
 | Arduino 3 | `src/arduino3_environment/` | Environmental monitoring |
 | Arduino 4 | `src/arduino4_air_quality/` | Air quality monitoring |
 
-Make sure the correct board and serial port are selected in the Arduino IDE.
+3. Connect the appropriate power lines and ensure all boards share a common ground. Refer to the wiring diagrams for the complete hardware configuration.
 
-3. Connect the appropriate power lines and ensure all boards share a common ground.
-
-Refer to the wiring diagrams in the docs/ directory for the complete hardware configuration.
-
-### 4. Power the peripheral Arduino boards first, followed by the central controller. Verify that the LCD displays the incoming sensor readings.
-
-The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
+### 4. Power the peripheral Arduino boards first, followed by the central controller. The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
 
 ## How to Use
 
 Once the system is assembled and powered on, you can watch the LCD screen on the main Arduino to view all the sensor readings, as well as cycle through them using the push buttons. To test the buzzer, bring and object within 5 cm of the ultrasonic sensor. You can also observe the LED's as the temperature and humidity in the environment around the sensors change, with Green being safe, Yellow not recommended and Red to leave immediately.
 
-Note, this project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Please always use actual certified alarms for safety monitoring.
-
-
 ## Challenges and Reflections
 
-One of the main challenges of this project was coordinating communication between multiple Arduino boards. Instead of having one Arduino perform every task, we needed to ensure that each board could independently collect information and communicate its readings to the central controller. We selected I2C because it allows multiple devices to communicate through a shared data and clock bus. This reduced the number of communication connections required and made the overall architecture easier to expand.
+One of the main challenges of this project was coordinating communication between multiple Arduino boards. Instead of having one Arduino perform every task, we needed to ensure that each board could independently collect information and communicate its readings to the central controller. We selected I2C because it allows multiple devices to communicate through a shared data and clock bus. This reduced the number of communication connections required and made the overall architecture easier to expand upon with more boards.
 
 Another challenge was integrating different types of sensors and output devices into one coordinated system. Each sensor produces information differently, requiring the system to interpret readings and determine when warnings should be activated. Dividing the project into separate Arduino responsibilities also made development and debugging more manageable. Individual components could be tested independently before being integrated into the complete system.
 
-Overall, this project provided hands-on experience with hardware communication, embedded programming, and designing a system composed of multiple interconnected devices.
+Overall this project provided hands-on experience with hardware communication, embedded programming, and designing a system of multiple interconnected devices.
 
