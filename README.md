@@ -132,6 +132,8 @@ Arduino 1 acts as the master controller, while the remaining boards operate as I
 
 *Figure 1: Hardware connections and I2C communication between the four Arduino boards.*
 
+### Individual Components
+
 ![Controller Arduino Wiring Diagram](docs/arduino1.png)
 
 *Figure 2: Wiring diagram for the main controller board.*
@@ -144,9 +146,6 @@ Arduino 1 acts as the master controller, while the remaining boards operate as I
 
 *Figure 4: Wiring diagram for the temperature Arduino and the CO Arduino board.*
 
-### Individual Components
-
-Add photographs showing the individual Arduino boards and their connected sensors.
 
 | Component | Description |
 |---|---|
