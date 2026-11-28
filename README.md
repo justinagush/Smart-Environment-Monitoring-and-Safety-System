@@ -8,7 +8,6 @@
 - [Hardware and Technologies](#hardware-and-technologies)
 - [Installation and Setup](#installation-and-setup)
 - [How to Use](#how-to-use)
-- [Project Outcomes](#project-outcomes)
 - [Challenges and Reflections](#challenges-and-reflections)
 
 ---
@@ -34,40 +33,34 @@ A central Arduino collects information from the other three boards and presents 
 
 ### How It Works
 
-1. Individual Arduino boards gather information from their connected environmental sensors.
-2. The peripheral boards transmit their sensor readings to the central Arduino using I2C.
-3. The system evaluates sensor readings against predefined thresholds.
-4. LEDs and a buzzer provide visual and audible warnings when certain conditions are detected.
-5. Users can interact with the LCD to view different environmental measurements.
-
-The goal was to combine multiple independent sensor systems into one coordinated monitoring solution.
+The individual Arduino boards gather information from their connected environmental sensors. The peripheral boards transmit their sensor readings to the central Arduino using I2C. The system evaluates sensor readings against predefined thresholds. LEDs and a buzzer provide visual and audible warnings when certain conditions are detected. Users can interact with the LCD on the main Arduino to view different environmental measurements.
 
 ## System Architecture
 
 The project uses a master-and-slave architecture, with Arduino 1 serving as the central controller and Arduinos 2, 3, and 4 acting as peripheral devices.
 
-### Arduino 1 – Central Controller
+### Arduino 1: Central Controller
 
 - Receives sensor information from the other Arduino boards.
 - Manages communication through the I2C bus.
 - Displays environmental readings on a 16x2 LCD.
 - Uses pushbuttons to cycle between different information displays.
 
-### Arduino 2 – Ultrasonic Proximity Detection
+### Arduino 2: Ultrasonic Proximity Detection
 
 - Uses an ultrasonic sensor to measure the distance of nearby objects.
 - Sends distance readings to the central controller.
 - Activates a buzzer when an object is detected within 5 cm.
 - Provides an additional proximity warning system.
 
-### Arduino 3 – Environmental Monitoring
+### Arduino 3: Temp and Humidity Monitoring
 
 - Collects temperature and humidity readings.
 - Uses photoresistors to monitor light intensity.
 - Sends collected sensor information to the central controller.
 - Uses LEDs to indicate environmental conditions.
 
-### Arduino 4 – Air Quality Monitoring
+### Arduino 4: Air Quality Monitoring
 
 - Uses a carbon monoxide sensor to monitor air quality.
 - Sends carbon monoxide readings to the central controller.
@@ -77,12 +70,12 @@ The project uses a master-and-slave architecture, with Arduino 1 serving as the 
 
 The four Arduino boards share an I2C communication bus using:
 
-- A4 – SDA (Serial Data)
-- A5 – SCL (Serial Clock)
-- 5V – Power
+- A4: SDA (Serial Data)
+- A5: SCL (Serial Clock)
+- 5V: Power
 - GND – Ground
 
-Arduino 1 acts as the master controller, while the remaining boards operate as I2C peripherals.
+Arduino 1 acts as the master controller, while the remaining boards act as I2C peripherals.
 
 ## Hardware and Technologies
 
@@ -100,21 +93,18 @@ Arduino 1 acts as the master controller, while the remaining boards operate as I
 - Breadboards and jumper wires
 - Appropriate resistors
 
-**Software and Technologies**
-- C++ (Arduino)
+**Software**
+- C++
 - Arduino IDE
 - I2C communication protocol
-- Analog and digital sensor interfacing
-- Embedded systems programming
 
-
-### System Wiring and Architecture
+### Full System Wiring
 
 ![System Wiring Diagram](docs/wiring_diagram.png)
 
 *Figure 1: Hardware connections and I2C communication between the four Arduino boards.*
 
-### Individual Components
+### Individual Arduino Wiring
 
 ![Controller Arduino Wiring Diagram](docs/arduino1.png)
 
@@ -128,9 +118,6 @@ Arduino 1 acts as the master controller, while the remaining boards operate as I
 
 *Figure 4: Wiring diagram for the temperature Arduino and the CO Arduino board.*
 
-
-| Component | Description |
-|---|---|
 | Arduino 1 | Central controller and LCD interface |
 | Arduino 2 | Ultrasonic sensor and buzzer |
 | Arduino 3 | Temperature, humidity, and light monitoring |
@@ -140,21 +127,18 @@ Arduino 1 acts as the master controller, while the remaining boards operate as I
 
 ### Requirements
 
-Before assembling the project, make sure you have:
+Before assembling, make sure you have:
 
-- Four Arduino Uno boards.
-- The sensors and output devices listed in the Hardware section.
-- Arduino IDE installed.
-- USB cables for programming and powering the boards.
-- Jumper wires and breadboards.
-  
+- Four Arduino Uno boards
+- The sensors and output devices listed
+- Arduino IDE installed and running
+- USB cables for powering the boards
+- Jumper wires and breadboards
 
 1. Open the Arduino IDE and load each .ino file from its corresponding directory under src/.
 
 2. Connect each Arduino individually to your computer and upload its corresponding program.
 
-| Arduino | Source Directory | Responsibility |
-|---|---|---|
 | Arduino 1 | src/arduino1_controller/ | Central controller |
 | Arduino 2 | src/arduino2_ultrasonic/ | Proximity detection |
 | Arduino 3 | src/arduino3_environment/ | Environmental monitoring |
@@ -182,31 +166,10 @@ The boards should be powered individually. Do not assume that one Arduino's USB 
 
 ## How to Use
 
-Once the system is assembled and powered:
-
-1. Observe the LCD screen on Arduino 1 to view incoming sensor readings.
-2. Press the pushbutton to cycle between temperature, humidity, carbon monoxide, light intensity, and distance readings.
-3. Bring an object within 5 cm of the ultrasonic sensor to activate the buzzer.
-4. Observe the LEDs as environmental readings cross their configured warning thresholds.
-5. Remove the object or return environmental conditions to the configured safe ranges to clear the corresponding alerts.
+Once the system is assembled and powered on, you can watch the LCD screen on the main Arduino to view all the sensor readings, as well as cycle through them using the push buttons. To test the buzzer, bring and object within 5 cm of the ultrasonic sensor. You can also observe the LED's as the temperature and humidity in the environment around the sensors change.
 
 Note, this project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Please always use actual certified alarms for safety monitoring.
 
-## Project Outcomes
-
-The completed project demonstrates how multiple microcontrollers can coordinate to collect environmental data and provide meaningful feedback.
-
-By distributing responsibilities across four Arduino boards, we created a modular system capable of monitoring several environmental conditions simultaneously.
-
-The project also demonstrates practical applications of:
-
-- Embedded C++ programming.
-- I2C master-peripheral communication.
-- Hardware and sensor integration.
-- Real-time data collection.
-- Threshold-based alert systems.
-- LCD interfaces and user interaction.
-- Collaborative hardware and software development.
 
 ## Challenges and Reflections
 
