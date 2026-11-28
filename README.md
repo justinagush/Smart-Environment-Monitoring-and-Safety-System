@@ -69,8 +69,6 @@ The four Arduino boards share an I2C communication bus using
 - 5V: Power
 - GND: Ground
 
-Arduino 1 acts as the master controller, while the remaining boards act as I2C peripherals.
-
 ## Hardware and Technologies
 
 **Hardware**
