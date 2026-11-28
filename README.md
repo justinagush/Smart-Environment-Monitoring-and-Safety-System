@@ -131,7 +131,8 @@ Arduino 1 acts as the master controller, while the remaining boards act as I2C p
 1. Open the Arduino IDE and load each .ino file from its corresponding directory under src/.
 
 2. Connect each Arduino individually to your computer and upload its corresponding program.
-
+| Arduino | src Directory | Function |
+|---|---|---|
 | Arduino 1 | src/arduino1_controller/ | Central controller |
 | Arduino 2 | src/arduino2_ultrasonic/ | Proximity detection |
 | Arduino 3 | src/arduino3_environment/ | Environmental monitoring |
