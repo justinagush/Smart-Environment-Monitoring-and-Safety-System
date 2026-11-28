@@ -167,20 +167,13 @@ Before assembling the project, make sure you have:
 - Arduino IDE installed.
 - USB cables for programming and powering the boards.
 - Jumper wires and breadboards.
+  
 
-### 1. Clone the Repository
-
-git clone https://github.com/YOUR-USERNAME/smart-environment-monitoring-system.git
-
-Navigate into the project directory:
-
-cd smart-environment-monitoring-system
-
-### 2. Open the Arduino Source Files
+### 1. Open the Arduino Source Files
 
 Open the Arduino IDE and load each .ino file from its corresponding directory under src/.
 
-### 3. Configure the Arduino Boards
+### 2. Configure the Arduino Boards
 
 Connect each Arduino individually to your computer and upload its corresponding program.
 
@@ -193,7 +186,7 @@ Connect each Arduino individually to your computer and upload its corresponding 
 
 Make sure the correct board and serial port are selected in the Arduino IDE.
 
-### 4. Connect the I2C Communication Bus
+### 3. Connect the I2C Communication Bus
 
 Connect the boards using the shared I2C lines:
 
@@ -209,11 +202,11 @@ Connect the appropriate power lines and ensure all boards share a common ground.
 
 Refer to the wiring diagrams in the docs/ directory for the complete hardware configuration.
 
-### 5. Power On the System
+### 4. Power On the System
 
 Power the peripheral Arduino boards first, followed by the central controller. Verify that the LCD displays the incoming sensor readings.
 
-**Important:** The boards should be powered individually or through an appropriate shared power arrangement. Do not assume that one Arduino's USB connection can safely power all four boards.
+**Important:** The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
 
 ## How to Use
 
@@ -225,7 +218,7 @@ Once the system is assembled and powered:
 4. Observe the LEDs as environmental readings cross their configured warning thresholds.
 5. Remove the object or return environmental conditions to the configured safe ranges to clear the corresponding alerts.
 
-**Safety Notice:** This project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Always use certified alarms for actual safety monitoring.
+**Safety Notice:** This project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Please always use actual certified alarms for safety monitoring.
 
 ## Project Outcomes
 
