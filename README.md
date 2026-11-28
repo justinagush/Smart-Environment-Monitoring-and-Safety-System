@@ -38,7 +38,7 @@ This project was developed collaboratively by four UIC Computer Science students
 | Team Member | Contribution |
 |---|---|
 | Turbayar Zorig | Arduino 4 |
-| Justin Agushi | Arduino 1 |
+| Justin Agushi | Controller Arduino |
 | Troy Moltumyr | Arduino 3 |
 | Andrew Russ | Arduino 2 |
 
@@ -132,6 +132,18 @@ Arduino 1 acts as the master controller, while the remaining boards operate as I
 ![System Wiring Diagram](docs/wiring_diagram.png)
 
 *Figure 1: Hardware connections and I2C communication between the four Arduino boards.*
+
+![Controller Arduino Wiring Diagram](docs/arduino1.png)
+
+*Figure 2: Wiring diagram for the main controller board.*
+
+![Ultrasonic Arduino Wiring Diagram](docs/arduino2.png)
+
+*Figure 3: Wiring diagram for the ultrasonic sensor board.*
+
+![Temperature and Airquality Arduino Wiring Diagram](docs/arduino3-4.png)
+
+*Figure 4: Wiring diagram for the temperature Arduino and the CO Arduino board.*
 
 ### Individual Components
 
