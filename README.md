@@ -127,8 +127,6 @@ Arduino 1 acts as the master controller, while the remaining boards act as I2C p
 
 ### Requirements
 
-Before assembling, make sure you have:
-
 - Four Arduino Uno boards
 - The sensors and output devices listed
 - Arduino IDE installed and running
