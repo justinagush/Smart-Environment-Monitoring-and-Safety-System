@@ -37,37 +37,37 @@ The project uses a master slave architecture, with Arduino 1 serving as the cent
 
 ### Arduino 1: Central Controller
 
-- Receives sensor information from the other Arduino boards.
-- Manages communication through I2C.
-- Displays environmental data on a 16x2 LCD.
-- Uses pushbuttons to cycle between different information on the LCD.
+- Receives sensor information from the other Arduino boards
+- Manages communication through I2C
+- Displays environmental data on a 16x2 LCD
+- Uses pushbuttons to cycle between different information on the LCD
 
 ### Arduino 2: Ultrasonic Proximity Detection
 
-- Uses an ultrasonic sensor to measure the distance of nearby objects.
-- Sends distance data to the central controller.
-- Activates a buzzer when an object is detected within 5 cm.
+- Uses an ultrasonic sensor to measure the distance of nearby objects
+- Sends distance data to the central controller
+- Activates a buzzer when an object is detected within 5 cm
 
 ### Arduino 3: Temp and Humidity Monitoring
 
-- Collects temperature and humidity readings.
-- Uses photoresistors to monitor light intensity.
-- Sends collected sensor data to the central controller.
-- Uses LEDs to indicate safe to hazardous conditions.
+- Collects temperature and humidity readings
+- Uses photoresistors to monitor light intensity
+- Sends collected sensor data to the central controller
+- Uses LEDs to indicate safe to hazardous conditions
 
 ### Arduino 4: Air Quality Monitoring
 
-- Uses a carbon monoxide sensor to monitor air quality.
-- Sends carbon monoxide data to the central controller.
+- Uses a carbon monoxide sensor to monitor air quality
+- Sends carbon monoxide data to the central controller
 
 ### Communication Between Boards
 
-The four Arduino boards share an I2C communication bus using:
+The four Arduino boards share an I2C communication bus using
 
 - A4: SDA (Serial Data)
 - A5: SCL (Serial Clock)
 - 5V: Power
-- GND – Ground
+- GND: Ground
 
 Arduino 1 acts as the master controller, while the remaining boards act as I2C peripherals.
 
