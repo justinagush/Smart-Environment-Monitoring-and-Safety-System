@@ -135,7 +135,7 @@ Arduino 1 acts as the master controller, while the remaining boards act as I2C p
 
 3. Connect the appropriate power lines and ensure all boards share a common ground. Refer to the wiring diagrams for the complete hardware configuration.
 
-### 4. Power the peripheral Arduino boards first, followed by the central controller. The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
+4. Power the peripheral Arduino boards first, followed by the central controller. The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
 
 ## How to Use
 
