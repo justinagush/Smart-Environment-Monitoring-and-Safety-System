@@ -134,10 +134,10 @@ Arduino 1 acts as the master controller, while the remaining boards act as I2C p
    
 | Arduino | src Directory | Responsibility |
 |---|---|---|
-| Arduino 1 | `src/arduino1_controller/` | Central controller |
-| Arduino 2 | `src/arduino2_ultrasonic/` | Proximity detection |
-| Arduino 3 | `src/arduino3_environment/` | Environmental monitoring |
-| Arduino 4 | `src/arduino4_air_quality/` | Air quality monitoring |
+| Arduino 1 | src/arduino1_controller/ | Central controller |
+| Arduino 2 | src/arduino2_ultrasonic/ | Proximity detection |
+| Arduino 3 | src/arduino3_environment/ | Environmental monitoring |
+| Arduino 4 | src/arduino4_air_quality/ | Air quality monitoring |
 
 Make sure the correct board and serial port are selected in the Arduino IDE.
 
