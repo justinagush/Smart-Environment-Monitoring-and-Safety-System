@@ -158,19 +158,15 @@ Before assembling the project, make sure you have:
 
 ### 1. Clone the Repository
 
-```bash
 git clone https://github.com/YOUR-USERNAME/smart-environment-monitoring-system.git
-```
 
 Navigate into the project directory:
 
-```bash
 cd smart-environment-monitoring-system
-```
 
 ### 2. Open the Arduino Source Files
 
-Open the Arduino IDE and load each `.ino` file from its corresponding directory under `src/`.
+Open the Arduino IDE and load each .ino file from its corresponding directory under src/.
 
 ### 3. Configure the Arduino Boards
 
@@ -178,10 +174,10 @@ Connect each Arduino individually to your computer and upload its corresponding 
 
 | Arduino | Source Directory | Responsibility |
 |---|---|---|
-| Arduino 1 | `src/arduino1_controller/` | Central controller |
-| Arduino 2 | `src/arduino2_ultrasonic/` | Proximity detection |
-| Arduino 3 | `src/arduino3_environment/` | Environmental monitoring |
-| Arduino 4 | `src/arduino4_air_quality/` | Air quality monitoring |
+| Arduino 1 | src/arduino1_controller/ | Central controller |
+| Arduino 2 | src/arduino2_ultrasonic/ | Proximity detection |
+| Arduino 3 | src/arduino3_environment/ | Environmental monitoring |
+| Arduino 4 | src/arduino4_air_quality/ | Air quality monitoring |
 
 Make sure the correct board and serial port are selected in the Arduino IDE.
 
@@ -189,17 +185,15 @@ Make sure the correct board and serial port are selected in the Arduino IDE.
 
 Connect the boards using the shared I2C lines:
 
-```text
 Arduino 1       Arduino 2       Arduino 3       Arduino 4
 
 A4 (SDA)  ------ A4 (SDA) ------ A4 (SDA) ------ A4 (SDA)
 A5 (SCL)  ------ A5 (SCL) ------ A5 (SCL) ------ A5 (SCL)
 GND       ------ GND       ------ GND       ------ GND
-```
 
 Connect the appropriate power lines and ensure all boards share a common ground.
 
-Refer to the wiring diagrams in the `docs/` directory for the complete hardware configuration.
+Refer to the wiring diagrams in the docs/ directory for the complete hardware configuration.
 
 ### 5. Power On the System
 
