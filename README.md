@@ -14,7 +14,7 @@
 
 ## Contributors
 
-This project was developed collaboratively by four UIC Computer Science students.
+This project was developed by four UIC Computer Science students.
 
 | Team Member | Contribution |
 |---|---|
