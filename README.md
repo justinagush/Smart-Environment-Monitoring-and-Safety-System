@@ -70,7 +70,6 @@ The project uses a master-and-slave architecture, with Arduino 1 serving as the 
 - Manages communication through the I2C bus.
 - Displays environmental readings on a 16x2 LCD.
 - Uses pushbuttons to cycle between different information displays.
-- Includes a potentiometer to adjust LCD contrast.
 
 ### Arduino 2 – Ultrasonic Proximity Detection
 
@@ -206,7 +205,7 @@ Refer to the wiring diagrams in the docs/ directory for the complete hardware co
 
 Power the peripheral Arduino boards first, followed by the central controller. Verify that the LCD displays the incoming sensor readings.
 
-**Important:** The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
+The boards should be powered individually. Do not assume that one Arduino's USB connection can safely power all four boards.
 
 ## How to Use
 
@@ -218,7 +217,7 @@ Once the system is assembled and powered:
 4. Observe the LEDs as environmental readings cross their configured warning thresholds.
 5. Remove the object or return environmental conditions to the configured safe ranges to clear the corresponding alerts.
 
-**Safety Notice:** This project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Please always use actual certified alarms for safety monitoring.
+Note, this project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Please always use actual certified alarms for safety monitoring.
 
 ## Project Outcomes
 
