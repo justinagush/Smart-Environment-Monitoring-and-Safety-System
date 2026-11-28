@@ -185,11 +185,13 @@ Make sure the correct board and serial port are selected in the Arduino IDE.
 
 Connect the boards using the shared I2C lines:
 
+```text
 Arduino 1       Arduino 2       Arduino 3       Arduino 4
 
 A4 (SDA)  ------ A4 (SDA) ------ A4 (SDA) ------ A4 (SDA)
 A5 (SCL)  ------ A5 (SCL) ------ A5 (SCL) ------ A5 (SCL)
 GND       ------ GND       ------ GND       ------ GND
+```
 
 Connect the appropriate power lines and ensure all boards share a common ground.
 
