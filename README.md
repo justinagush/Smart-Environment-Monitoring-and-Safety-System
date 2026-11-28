@@ -4,7 +4,6 @@
 
 - [Contributors](#contributors)
 - [Project Overview](#project-overview)
-- [System Architecture](#system-architecture)
 - [Hardware and Technologies](#hardware-and-technologies)
 - [Installation and Setup](#installation-and-setup)
 - [How to Use](#how-to-use)
@@ -27,35 +26,33 @@ This project was developed by four UIC Computer Science students.
 
 The Smart Environment Monitoring and Safety System is a project designed to monitor environmental conditions and provide immediate feedback when potentially unsafe situations are detected. The system uses four Arduino Uno boards connected through I2C communication. Each board is responsible for a different part of the monitoring process, allowing multiple sensors to operate at the same time without relying on a single microcontroller to handle every task. A central Arduino collects information from the other three boards and presents the readings on an LCD screen. Depending on the detected conditions, the system can also activate LEDs or a buzzer to notify users of potential hazards.
 
-### How It Works
+**How It Works**
 
 The individual Arduino boards gather information from their connected environmental sensors. The peripheral boards transmit their sensor readings to the central Arduino using I2C. The system evaluates sensor readings against predefined thresholds. LEDs and a buzzer provide visual and audible warnings when certain conditions are detected. Users can interact with the LCD on the main Arduino to view different environmental measurements.
 
-## System Architecture
-
 The project uses a master slave architecture, with Arduino 1 serving as the central controller and Arduinos 2, 3, and 4 acting as peripheral devices.
 
-### Arduino 1: Central Controller
+**Arduino 1: Central Controller**
 
 - Receives sensor information from the other Arduino boards
 - Manages communication through I2C
 - Displays environmental data on a 16x2 LCD
 - Uses pushbuttons to cycle between different information on the LCD
 
-### Arduino 2: Ultrasonic Proximity Detection
+**Arduino 2: Ultrasonic Proximity Detection**
 
 - Uses an ultrasonic sensor to measure the distance of nearby objects
 - Sends distance data to the central controller
 - Activates a buzzer when an object is detected within 5 cm
 
-### Arduino 3: Temp and Humidity Monitoring
+**Arduino 3: Temp and Humidity Monitoring**
 
 - Collects temperature and humidity readings
 - Uses photoresistors to monitor light intensity
 - Sends collected sensor data to the central controller
 - Uses LEDs to indicate safe to hazardous conditions
 
-### Arduino 4: Air Quality Monitoring
+**Arduino 4: Air Quality Monitoring**
 
 - Uses a carbon monoxide sensor to monitor air quality
 - Sends carbon monoxide data to the central controller
