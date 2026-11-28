@@ -2,7 +2,6 @@
 
 ## Table of Contents
 
-- [Features](#features)
 - [Contributors](#contributors)
 - [Project Overview](#project-overview)
 - [System Architecture](#system-architecture)
@@ -13,18 +12,6 @@
 - [Challenges and Reflections](#challenges-and-reflections)
 
 ---
-
-## Features
-
-- **Multi-Arduino Architecture:** Four Arduino Uno boards work together to collect and process environmental information.
-- **I2C Communication:** A central Arduino communicates with three peripheral Arduino boards to retrieve sensor readings.
-- **Temperature and Humidity Monitoring:** Tracks environmental temperature and humidity levels.
-- **Air Quality Monitoring:** Uses a carbon monoxide sensor to monitor potentially unsafe air conditions.
-- **Light Intensity Detection:** Uses photoresistors to measure surrounding light levels.
-- **Ultrasonic Proximity Detection:** Measures the distance of nearby objects and activates an audible alarm when an object approaches within 5 cm.
-- **Visual Warning Indicators:** LEDs communicate different environmental warning conditions.
-- **LCD Interface:** Displays collected sensor readings in real time.
-- **Interactive Controls:** Pushbuttons allow users to cycle through different sensor readings, while a potentiometer adjusts LCD contrast.
 
 ## Contributors
 
