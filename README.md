@@ -118,11 +118,6 @@ Arduino 1 acts as the master controller, while the remaining boards act as I2C p
 
 *Figure 4: Wiring diagram for the temperature Arduino and the CO Arduino board.*
 
-| Arduino 1 | Central controller and LCD interface |
-| Arduino 2 | Ultrasonic sensor and buzzer |
-| Arduino 3 | Temperature, humidity, and light monitoring |
-| Arduino 4 | Carbon monoxide monitoring |
-
 ## Installation and Setup
 
 ### Requirements
