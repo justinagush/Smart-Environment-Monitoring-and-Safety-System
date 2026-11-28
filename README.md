@@ -151,7 +151,7 @@ The boards should be powered individually. Do not assume that one Arduino's USB 
 
 ## How to Use
 
-Once the system is assembled and powered on, you can watch the LCD screen on the main Arduino to view all the sensor readings, as well as cycle through them using the push buttons. To test the buzzer, bring and object within 5 cm of the ultrasonic sensor. You can also observe the LED's as the temperature and humidity in the environment around the sensors change.
+Once the system is assembled and powered on, you can watch the LCD screen on the main Arduino to view all the sensor readings, as well as cycle through them using the push buttons. To test the buzzer, bring and object within 5 cm of the ultrasonic sensor. You can also observe the LED's as the temperature and humidity in the environment around the sensors change, with Green being safe, Yellow not recommended and Red to leave immediately.
 
 Note, this project is an educational prototype and is not a certified carbon monoxide detector or replacement for commercial safety equipment. Please always use actual certified alarms for safety monitoring.
 
