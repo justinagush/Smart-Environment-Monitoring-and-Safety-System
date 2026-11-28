@@ -57,7 +57,7 @@ The project uses a master slave architecture, with Arduino 1 serving as the cent
 - Uses a carbon monoxide sensor to monitor air quality
 - Sends carbon monoxide data to the central controller
 
-### Communication Between Boards
+**Communication Between Boards**
 
 The four Arduino boards share an I2C communication bus using
 
@@ -87,13 +87,13 @@ The four Arduino boards share an I2C communication bus using
 - Arduino IDE
 - I2C communication protocol
 
-### Full System Wiring
+**Full System Wiring**
 
 ![System Wiring Diagram](docs/wiring_diagram.png)
 
 *Figure 1: Hardware connections and I2C communication between the four Arduino boards.*
 
-### Individual Arduino Wiring
+**Individual Arduino Wiring**
 
 ![Controller Arduino Wiring Diagram](docs/arduino1.png)
 
@@ -109,7 +109,7 @@ The four Arduino boards share an I2C communication bus using
 
 ## Installation and Setup
 
-### Requirements
+**Requirements**
 
 - Four Arduino Uno boards
 - The sensors and output devices listed
