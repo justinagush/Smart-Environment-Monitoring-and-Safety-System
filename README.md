@@ -1,7 +1,5 @@
 # Smart Environment Monitoring and Safety System
 
-**A Four-Arduino Environmental Monitoring and Safety System Using I2C Communication**
-
 ![Arduino](https://img.shields.io/badge/Platform-Arduino_Uno-00979D?logo=arduino&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Communication](https://img.shields.io/badge/Communication-I2C-blue)
@@ -18,8 +16,6 @@
 - [How to Use](#how-to-use)
 - [Project Outcomes](#project-outcomes)
 - [Challenges and Reflections](#challenges-and-reflections)
-- [Acknowledgments](#acknowledgments)
-- [License](#license)
 
 ---
 
@@ -41,12 +37,10 @@ This project was developed collaboratively by four UIC Computer Science students
 
 | Team Member | Contribution |
 |---|---|
-| Turbayar Zorig | [Add individual responsibilities] |
-| Justin Agushi | [Add individual responsibilities] |
-| Troy Moltumyr | [Add individual responsibilities] |
-| Andrew Russ | [Add individual responsibilities] |
-
-*Individual contributions should be updated to accurately reflect each member's work.*
+| Turbayar Zorig | Arduino 4 |
+| Justin Agushi | Arduino 1 |
+| Troy Moltumyr | Arduino 3 |
+| Andrew Russ | Arduino 2 |
 
 ## Project Overview
 
@@ -58,11 +52,11 @@ A central Arduino collects information from the other three boards and presents 
 
 ### How It Works
 
-1. **Collect:** Individual Arduino boards gather information from their connected environmental sensors.
-2. **Communicate:** The peripheral boards transmit their sensor readings to the central Arduino using I2C.
-3. **Process:** The system evaluates sensor readings against predefined thresholds.
-4. **Alert:** LEDs and a buzzer provide visual and audible warnings when certain conditions are detected.
-5. **Display:** Users can interact with the LCD to view different environmental measurements.
+1. Individual Arduino boards gather information from their connected environmental sensors.
+2. The peripheral boards transmit their sensor readings to the central Arduino using I2C.
+3. The system evaluates sensor readings against predefined thresholds.
+4. LEDs and a buzzer provide visual and audible warnings when certain conditions are detected.
+5. Users can interact with the LCD to view different environmental measurements.
 
 The goal was to combine multiple independent sensor systems into one coordinated monitoring solution.
 
