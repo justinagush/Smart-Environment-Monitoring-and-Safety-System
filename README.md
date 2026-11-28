@@ -1,10 +1,5 @@
 # Smart Environment Monitoring and Safety System
 
-![Arduino](https://img.shields.io/badge/Platform-Arduino_Uno-00979D?logo=arduino&logoColor=white)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![Communication](https://img.shields.io/badge/Communication-I2C-blue)
-![Project](https://img.shields.io/badge/Project-Embedded_Systems-orange)
-
 ## Table of Contents
 
 - [Features](#features)
